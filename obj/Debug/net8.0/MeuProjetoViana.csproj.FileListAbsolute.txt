@@ -1,0 +1,14 @@
+/home/gusta/MeuProjetoViana/bin/Debug/net8.0/MeuProjetoViana
+/home/gusta/MeuProjetoViana/bin/Debug/net8.0/MeuProjetoViana.deps.json
+/home/gusta/MeuProjetoViana/bin/Debug/net8.0/MeuProjetoViana.runtimeconfig.json
+/home/gusta/MeuProjetoViana/bin/Debug/net8.0/MeuProjetoViana.dll
+/home/gusta/MeuProjetoViana/bin/Debug/net8.0/MeuProjetoViana.pdb
+/home/gusta/MeuProjetoViana/obj/Debug/net8.0/MeuProjetoViana.GeneratedMSBuildEditorConfig.editorconfig
+/home/gusta/MeuProjetoViana/obj/Debug/net8.0/MeuProjetoViana.AssemblyInfoInputs.cache
+/home/gusta/MeuProjetoViana/obj/Debug/net8.0/MeuProjetoViana.AssemblyInfo.cs
+/home/gusta/MeuProjetoViana/obj/Debug/net8.0/MeuProjetoViana.csproj.CoreCompileInputs.cache
+/home/gusta/MeuProjetoViana/obj/Debug/net8.0/MeuProjetoViana.dll
+/home/gusta/MeuProjetoViana/obj/Debug/net8.0/refint/MeuProjetoViana.dll
+/home/gusta/MeuProjetoViana/obj/Debug/net8.0/MeuProjetoViana.pdb
+/home/gusta/MeuProjetoViana/obj/Debug/net8.0/MeuProjetoViana.genruntimeconfig.cache
+/home/gusta/MeuProjetoViana/obj/Debug/net8.0/ref/MeuProjetoViana.dll
